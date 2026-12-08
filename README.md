@@ -1,5 +1,5 @@
-# Program-to-implement-FCFS-Scheduling-
-# Experiment 1: FCFS CPU Scheduling Algorithm
+#EXP1a Program-to-implement-FCFS-Scheduling-
+
 
 ## Aim
 To write and execute a C program to implement the First Come First Serve (FCFS) CPU Scheduling Algorithm and calculate the Waiting Time and Turnaround Time for each process.
